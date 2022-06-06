@@ -1,3 +1,9 @@
+
+![dns-example-2 (1)](https://user-images.githubusercontent.com/103309054/172121002-e194f7cd-d074-4e61-8216-81e7759110c6.png)
+
+
+Image of DNS☝
+
 **# # Domain Name System(DNS)**
 
 The Domain Name System (DNS) Server is a server that is specifically used for matching website hostnames (like example.com)to their corresponding Internet Protocol or IP addresses. The DNS server contains a database of public IP addresses and their corresponding domain names.  Every device connected to the internet has a unique IP address that helps to identify it, according to the IPv4 or IPV6 protocols. The same goes for web servers that host websites. For example, the IP address of one CDNetworks server located in Mountain View, California is 157.185.170.144. 
